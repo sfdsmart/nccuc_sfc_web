@@ -14,6 +14,15 @@ import {
   toSearch,
 } from "../src/app/finance_information/regulation_database/query.mjs";
 
+test("沒有國際地區時忽略舊網址的地區條件，保留來源和時間軸設定", () => {
+  const search = "?region=未分類&source=臺灣&view=timeline";
+  const filters = fromSearch(search, []);
+  assert.equal(filters.region, "");
+  assert.equal(filters.source, "臺灣");
+  assert.equal(filters.view, "timeline");
+  assert.equal(fromSearch("?region=歐盟", ["歐盟"]).region, "歐盟");
+});
+
 const meta = {
   jurisdictions: [{ id: "j", code: "a", label: "甲" }],
   categories: [],

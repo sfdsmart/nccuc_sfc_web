@@ -26,7 +26,7 @@ const allowed = {
   needs_review: ["", "true", "false"],
   sort: ["date", "-date", "name", "-name", "number", "-number", "updated", "-updated"],
 };
-export function fromSearch(search) {
+export function fromSearch(search, regions) {
   const params = new URLSearchParams(search);
   const result = { ...initial };
   for (const [key, fallback] of Object.entries(initial)) {
@@ -39,6 +39,7 @@ export function fromSearch(search) {
       result[key] = /^\d{4}-\d\d-\d\d$/.test(value) ? value : "";
     else if (!allowed[key] || allowed[key].includes(value)) result[key] = value;
   }
+  if (regions?.length === 0) result.region = "";
   return result;
 }
 
