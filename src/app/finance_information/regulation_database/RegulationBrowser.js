@@ -202,7 +202,8 @@ export default function RegulationBrowser({ items, updated }) {
     () => window.location.search,
     () => "",
   );
-  const filters = fromSearch(search);
+  const regions = [...new Set(items.filter((r) => r.international).flatMap((r) => r.regions).filter(Boolean))];
+  const filters = fromSearch(search, regions);
   const timeline = filters.view === "timeline";
   const size = filters.page_size;
   const [selected, setSelected] = useState(null);
@@ -213,7 +214,6 @@ export default function RegulationBrowser({ items, updated }) {
   const results = filterItems(visible, filters, timeline);
   const pages = Math.ceil(results.length / size);
   const page = Math.min(filters.page, Math.max(1, pages));
-  const regions = [...new Set(items.flatMap((r) => r.regions))];
   const series = [
     ...new Set(
       items
@@ -326,17 +326,19 @@ export default function RegulationBrowser({ items, updated }) {
           </button>
         </div>
         <div className={styles.advanced}>
-          <select
-            aria-label="國際地區"
-            value={filters.region}
-            onChange={(e) => change({ region: e.target.value })}
-          >
-            <option value="">全部國際地區</option>
-            <option>未分類</option>
-            {regions.map((name) => (
-              <option key={name}>{name}</option>
-            ))}
-          </select>
+          {regions.length > 0 && (
+            <select
+              aria-label="國際地區"
+              value={filters.region}
+              onChange={(e) => change({ region: e.target.value })}
+            >
+              <option value="">全部國際地區</option>
+              <option>未分類</option>
+              {regions.map((name) => (
+                <option key={name}>{name}</option>
+              ))}
+            </select>
+          )}
           <select
             aria-label="系列"
             value={filters.series}
