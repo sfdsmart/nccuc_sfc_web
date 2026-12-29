@@ -58,7 +58,7 @@
   margin-right: 5px;
 }
 .scroller {
-  height: clamp(430px, 68vh, 720px);
+  height: clamp(550px, 68vh, 720px);
   overflow: auto;
   border: 1px solid #cbded8;
   border-radius: 10px;
@@ -188,6 +188,6 @@
     display: none;
   }
   .scroller {
-    height: clamp(360px, 54vh, 560px);
+    height: clamp(360px, 80vh, 560px);
   }
 }

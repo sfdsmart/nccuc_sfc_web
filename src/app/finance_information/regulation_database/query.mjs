@@ -13,6 +13,7 @@ export const initial = {
   intlCategory: "",
   twCategory: "",
   region: "",
+  placement: "balanced",
   layout: "main",
   view: "list",
   page: 1,
@@ -21,6 +22,7 @@ export const initial = {
 const allowed = {
   basis: ["effective", "passed"],
   view: ["list", "timeline"],
+  placement: ["balanced", "source"],
   layout: ["main", "copy"],
   sort: ["date", "-date", "name", "-name", "number", "-number", "updated", "-updated"],
 };

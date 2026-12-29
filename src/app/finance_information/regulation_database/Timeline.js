@@ -4,6 +4,7 @@ import { makeChart, cardHeight, cardWidth } from "./timeline.mjs";
 import css from "./timeline.module.css";
 
 const shortcuts = { official: "官" };
+const unclassifiedColor = "#b8c7c3";
 
 function Card({ card, basis, open }) {
   const { item, center, top, saved } = card;
@@ -16,7 +17,7 @@ function Card({ card, basis, open }) {
         top,
         width: cardWidth,
         height: cardHeight,
-        borderTopColor: item.color || "#b8c7c3",
+        borderTopColor: item.color || unclassifiedColor,
       }}
       data-saved={saved}
     >
@@ -35,7 +36,7 @@ function Card({ card, basis, open }) {
           {item.symbol}
           {item.name}
         </strong>
-        <small>{item.mandatory}</small>
+        <small>{item.mandatory || "未分類"}</small>
       </button>
       <div className={css.links}>
         {Object.keys(linkKinds).map((kind) => {
@@ -76,11 +77,11 @@ function Card({ card, basis, open }) {
 
 function Legend({ items }) {
   const statuses = new Map(items.map((r) => [r.status, r.symbol]));
-  const colors = new Map(items.filter((r) => r.mandatory).map((r) => [r.mandatory, r.color]));
+  const colors = new Map(items.map((r) => [r.mandatory || "未分類", r.color || unclassifiedColor]));
   return (
     <div className={css.legend}>
       <div>
-        <b>法規狀態</b>
+        <b>圓點代表法規狀態</b>
         {[...statuses].map(([label, symbol]) => (
           <span key={label}>
             {symbol} {label}
@@ -88,7 +89,7 @@ function Legend({ items }) {
         ))}
       </div>
       <div>
-        <b>強制性</b>
+        <b>卡片頂端色條代表強制程度</b>
         {[...colors].map(([label, color]) => (
           <span key={label}>
             <i style={{ backgroundColor: color }} />
@@ -268,7 +269,7 @@ function Board({ chart, basis, open, view }) {
 
 export default function Timeline({ items, filters, open }) {
   const { basis, layout } = filters;
-  const chart = makeChart(items, basis, layout);
+  const chart = makeChart(items, basis, layout, filters.placement === "source");
   return (
     <section className={css.timeline}>
       {chart.cards.length > 0 && (
