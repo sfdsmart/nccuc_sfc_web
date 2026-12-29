@@ -5,7 +5,6 @@ export const initial = {
   status: [],
   mandatory: [],
   series: "",
-  needs_review: "",
   year: "",
   date_from: "",
   date_to: "",
@@ -23,7 +22,6 @@ const allowed = {
   basis: ["effective", "passed"],
   view: ["list", "timeline"],
   layout: ["main", "copy"],
-  needs_review: ["", "true", "false"],
   sort: ["date", "-date", "name", "-name", "number", "-number", "updated", "-updated"],
 };
 export function fromSearch(search, regions) {
@@ -75,7 +73,6 @@ export function filterItems(items, filters, timeline = false) {
     date_from,
     date_to,
     series,
-    needs_review,
     sort,
   } = { ...initial, ...filters };
   const search = q.trim().toLowerCase();
@@ -100,7 +97,6 @@ export function filterItems(items, filters, timeline = false) {
         (!status.length || status.includes(r.status)) &&
         (!mandatory.length || mandatory.includes(r.mandatory ?? "未分類")) &&
         (!series || series === r.series) &&
-        (!needs_review || String(r.needs_review) === needs_review) &&
         (!year || date?.startsWith(year)) &&
         (!date_from || (date && date >= date_from)) &&
         (!date_to || (date && date <= date_to)) &&

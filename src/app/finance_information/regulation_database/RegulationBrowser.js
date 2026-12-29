@@ -116,7 +116,7 @@ function Details({ item, close, items, open }) {
         <Icon name="close" />
       </button>
       <p className={styles.kicker}>
-        {item.source} {item.needs_review && <span className={styles.pending}>待確認</span>}
+        {item.source}
         {item.number && " ・ 編號 " + item.number}
       </p>
       <h2 id="regulation-name">{item.name}</h2>
@@ -145,7 +145,6 @@ function Details({ item, close, items, open }) {
           <h3>同系列其他版本</h3>
           {siblings.map((s, i) => (
             <button key={i} onClick={() => open(s)}>
-              {s.needs_review ? "【待確認】" : ""}
               {s.name} {s.version}（{s.effective || "日期未定"}）
             </button>
           ))}
@@ -349,15 +348,6 @@ export default function RegulationBrowser({ items, updated }) {
               <option key={name}>{name}</option>
             ))}
           </select>
-          <select
-            aria-label="確認狀態"
-            value={filters.needs_review}
-            onChange={(e) => change({ needs_review: e.target.value })}
-          >
-            <option value="">全部確認狀態</option>
-            <option value="true">待確認</option>
-            <option value="false">已確認</option>
-          </select>
           <label>
             起始
             <input
@@ -471,7 +461,7 @@ export default function RegulationBrowser({ items, updated }) {
                   <span className={styles.source}>{r.source}</span>
                   <strong>
                     {r.number && <small className={styles.number}>{r.number}</small>}
-                    {r.name} {r.needs_review && <span className={styles.pending}>待確認</span>}
+                    {r.name}
                   </strong>
                   <span>{r.category || "未分類"}</span>
                   <span className={styles.status}>
