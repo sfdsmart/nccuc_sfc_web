@@ -76,7 +76,6 @@ export function snapshot(rows, meta) {
       international: r.jurisdiction.code === "intl",
       source: label(meta.jurisdictions.find((j) => j.code === r.jurisdiction.code) ?? r.jurisdiction),
       number: r.legacy_code,
-      needs_review: r.needs_review,
       series: r.series?.name ?? null,
       series_order: r.series_order ?? null,
       version: r.version_label ?? null,

@@ -66,7 +66,6 @@ test("僅保留官方文件，排除團隊網址與已刪除項目", () => {
     {
       source: "甲",
       number: "1(2)",
-      needs_review: false,
       series: null,
       series_order: null,
       version: null,
@@ -178,7 +177,7 @@ test("主版與自訂版均依來源分側，已排入的方框不互相遮擋",
       }
     }
 });
-test("待確認項目可查詢且不包含內部說明", () => {
+test("公開資料保留所有項目，排除核對標記和說明，忽略舊網址的確認條件", () => {
   const { items } = snapshot(
     [
       row,
@@ -195,8 +194,14 @@ test("待確認項目可查詢且不包含內部說明", () => {
   );
   assert.equal(items.length, 2);
   assert.equal(JSON.stringify(items).includes("內部"), false);
-  assert.equal(filterItems(items, { needs_review: "true", series: "系列甲" })[0].version, "第二版");
-  assert.equal(filterItems(items, { needs_review: "false" }).length, 1);
+  assert.equal(filterItems(items, { series: "系列甲" })[0].version, "第二版");
+  assert.ok(items.every((item) => !("needs_review" in item)));
+  for (const value of ["true", "false"]) {
+    const filters = fromSearch("?needs_review=" + value);
+    assert.equal(toSearch(filters), "");
+    assert.equal(filterItems(items, filters).length, 2);
+    assert.equal(filterItems(items, filters, true).length, 2);
+  }
 });
 test("網址保留複選、查詢字元、排序與分頁", () => {
   const filters = {

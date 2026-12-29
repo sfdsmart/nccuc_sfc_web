@@ -25,16 +25,14 @@ function Card({ card, basis, open }) {
         draggable={false}
         title={item.name}
         onClick={() => open(item)}
-        aria-label={
-          (item.needs_review ? "待確認 " : "") + item.source + " " + item.name + " " + item[basis]
-        }
+        aria-label={item.source + " " + item.name + " " + item[basis]}
       >
         <span className={css.meta}>
           <span>{item.source}</span>
           <time>{item[basis]}</time>
         </span>
         <strong>
-          {item.symbol} {item.needs_review && "【待確認】"}
+          {item.symbol}
           {item.name}
         </strong>
         <small>{item.mandatory}</small>
