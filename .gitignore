@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# In-progress export
+/src/app/finance_information/regulation_database/data.json.tmp

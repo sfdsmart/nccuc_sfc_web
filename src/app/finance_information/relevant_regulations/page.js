@@ -1,5 +1,6 @@
 'use client';
 import { useState } from 'react';
+import Link from 'next/link';
 import { International_regulations, Taiwan_regulations } from './regulations';
 
 export default function AboutContactPage() {
@@ -8,12 +9,20 @@ export default function AboutContactPage() {
   return (
     <main className="flex flex-col items-center justify-start px-6 lg:px-16 py-8 lg:py-12">
       <section className="w-full max-w-5xl">
-        <h1
-          className="text-2xl lg:text-3xl font-bold text-gray-800 mb-6 lg:mb-8 ml-2"
-          style={{ fontFamily: "'KaiTi', '標楷體', serif" }}
-        >
-          永續財務相關法規
-        </h1>
+        <div className="flex flex-wrap items-center justify-between gap-4 mb-6 lg:mb-8">
+          <h1
+            className="text-2xl lg:text-3xl font-bold text-gray-800 ml-2"
+            style={{ fontFamily: "'KaiTi', '標楷體', serif" }}
+          >
+            永續財務相關法規
+          </h1>
+          <Link
+            href="/finance_information/regulation_database"
+            className="inline-flex items-center gap-3 rounded-md bg-emerald-800 px-4 py-2.5 font-medium text-white hover:bg-emerald-900"
+          >
+            永續金融法規資料庫 <span aria-hidden="true">→</span>
+          </Link>
+        </div>
 
     <div className="flex justify-center gap-25 lg:gap-60 border-b border-gray-200 mb-6">
           <button

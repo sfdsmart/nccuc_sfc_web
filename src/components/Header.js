@@ -31,6 +31,7 @@ export default function Header() {
       items: [
         { label: "永續新知", href: "/finance_information/news" },
         { label: "永續財務相關法規", href: "/finance_information/relevant_regulations" },
+        { label: "永續金融法規資料庫", href: "/finance_information/regulation_database" },
       ],
     },
     {
@@ -57,7 +58,7 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 bg-white border-b-2 border-gray-200 relative">
-      <div className="w-full max-w-6xl mx-auto px-4 lg:px-8 py-4 lg:py-6 flex justify-between items-center bg-white relative z-20">
+      <div className="w-full max-w-6xl mx-auto px-4 lg:px-8 py-4 lg:py-6 flex flex-wrap lg:flex-nowrap justify-between items-center bg-white relative z-20">
         {/* 左側：Logo 和文字 */}
         <div className="flex items-center lg:gap-6">
           <div className="flex items-center justify-center shrink-0">
@@ -88,6 +89,8 @@ export default function Header() {
 
         {/* 漢堡選單按鈕 (只在手機平板顯示) */}
         <button
+          aria-label="主選單"
+          aria-expanded={isMobileMenuOpen}
           className="lg:hidden p-2 text-gray-600 hover:text-gray-900 focus:outline-none"
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
         >
@@ -127,7 +130,7 @@ export default function Header() {
 
               {/* 下拉選單 (加入 && 判斷，確保 item.items 存在才渲染) */}
               {item.items && item.items.length > 0 && (
-                <div className="absolute left-1/2 -translate-x-1/2 top-full min-w-max bg-white border border-gray-200 shadow-lg rounded-md py-2 z-50 opacity-0 pointer-events-none group-hover:opacity-100 group-hover:pointer-events-auto transition-opacity duration-200">
+                <div className="absolute left-1/2 -translate-x-1/2 top-full min-w-max bg-white border border-gray-200 shadow-lg rounded-md py-2 z-50 opacity-0 pointer-events-none group-hover:opacity-100 group-hover:pointer-events-auto group-focus-within:opacity-100 group-focus-within:pointer-events-auto transition-opacity duration-200">
                   {item.items.map((subItem) => (
                     <a
                       key={subItem.label}
