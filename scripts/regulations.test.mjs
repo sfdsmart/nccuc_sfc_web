@@ -161,22 +161,44 @@ test("國際與臺灣分類分別篩選", () => {
   );
 });
 
-test("主版與自訂版均依來源分側，已排入的方框不互相遮擋", async () => {
-  const file = new URL("../src/app/finance_information/regulation_database/data.json", import.meta.url);
-  const { items } = JSON.parse(await readFile(file, "utf8"));
-  for (const basis of ["effective", "passed"])
-    for (const layout of ["main", "copy"]) {
-      const visible = items.filter((r) => Object.hasOwn(r.timeline, layout));
-      const { cards, axis, undated } = makeChart(visible, basis, layout);
-      assert.equal(cards.length + undated.length, visible.length);
-      for (const [i, a] of cards.entries()) {
-        assert.ok(a.item.international ? a.top + cardHeight < axis : a.top > axis);
-        for (const b of cards.slice(i + 1)) {
-          assert.ok(Math.abs(a.center - b.center) >= cardWidth || Math.abs(a.top - b.top) >= cardHeight);
+test("同日同來源的卡片預設上下均排，保留原始日期位置", () => {
+  const rows = Array.from({ length: 6 }, () => ({
+    international: false, effective: "2026.02.26", timeline: { main: null },
+  }));
+  const { cards, axis } = makeChart(rows, "effective", "main");
+  assert.equal(cards.filter((c) => c.top < axis).length, 3);
+  assert.equal(new Set(cards.map((c) => c.center)).size, 1);
+  assert.equal(new Set(cards.map((c) => c.top)).size, 6);
+  assert.equal(fromSearch("?placement=source").placement, "source");
+  assert.equal(fromSearch("").placement, "balanced");
+});
+
+test("短區間的密集日期與同日卡片可在軸線上下各兩列顯示", () => {
+  const dates = ["2025.05.06", "2025.12.19", ...Array(3).fill("2026.02.26"), ...Array(3).fill("2026")];
+  const rows = dates.map((effective) => ({ effective, timeline: { main: null } }));
+  const { cards, axis } = makeChart(rows, "effective", "main");
+  assert.equal(cards.filter((c) => c.top < axis).length, 4);
+  assert.ok(cards.every((c) => c.lane < 2));
+});
+
+for (const split of [true, false]) {
+  test((split ? "按來源分排" : "上下均排") + "時主版與自訂版卡片不重疊", async () => {
+    const file = new URL("../src/app/finance_information/regulation_database/data.json", import.meta.url);
+    const { items } = JSON.parse(await readFile(file, "utf8"));
+    for (const basis of ["effective", "passed"])
+      for (const layout of ["main", "copy"]) {
+        const visible = items.filter((r) => Object.hasOwn(r.timeline, layout));
+        const { cards, axis, undated } = makeChart(visible, basis, layout, split);
+        assert.equal(cards.length + undated.length, visible.length);
+        for (const [i, a] of cards.entries()) {
+          if (split) assert.ok(a.item.international ? a.top + cardHeight < axis : a.top > axis);
+          for (const b of cards.slice(i + 1)) {
+            assert.ok(Math.abs(a.center - b.center) >= cardWidth || Math.abs(a.top - b.top) >= cardHeight);
+          }
         }
       }
-    }
-});
+  });
+}
 test("公開資料保留所有項目，排除核對標記和說明，忽略舊網址的確認條件", () => {
   const { items } = snapshot(
     [

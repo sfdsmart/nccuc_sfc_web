@@ -399,14 +399,24 @@ export default function RegulationBrowser({ items, updated }) {
               ))}
             </select>
             {timeline ? (
-              <select
-                aria-label="時間軸版本"
-                value={filters.layout}
-                onChange={(e) => change({ layout: e.target.value })}
-              >
-                <option value="main">主要版本</option>
-                <option value="copy">自訂版本</option>
-              </select>
+              <>
+                <select
+                  aria-label="時間軸版本"
+                  value={filters.layout}
+                  onChange={(e) => change({ layout: e.target.value })}
+                >
+                  <option value="main">主要版本</option>
+                  <option value="copy">自訂版本</option>
+                </select>
+                <select
+                  aria-label="卡片排列方式"
+                  value={filters.placement}
+                  onChange={(e) => change({ placement: e.target.value })}
+                >
+                  <option value="balanced">上下均排</option>
+                  <option value="source">按來源分排</option>
+                </select>
+              </>
             ) : (
               <>
                 <select

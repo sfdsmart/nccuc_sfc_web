@@ -1,6 +1,5 @@
 import { scaleLinear } from "d3-scale";
 
-const spacing = 240;
 const laneStep = 116;
 export const cardHeight = 106;
 export const cardWidth = 210;
@@ -12,7 +11,7 @@ export function yearValue(date) {
   return year + (anchor - start) / (Date.UTC(year + 1, 0, 1) - start);
 }
 
-export function makeChart(items, basis, layout) {
+export function makeChart(items, basis, layout, splitBySource = false) {
   const dated = items
     .filter((item) => item[basis])
     .map((item) => ({
@@ -25,7 +24,10 @@ export function makeChart(items, basis, layout) {
   if (!dated.length) return { cards: [], undated };
   const start = Math.floor(dated[0].date);
   const end = Math.floor(dated.at(-1).date);
-  const width = (end - start + 1) * spacing + 2 * 120;
+  // Give short ranges room for adjacent dates without moving their anchors.
+  const years = end - start + 1;
+  const spacing = splitBySource ? 240 : Math.max(240, Math.min(680, 1360 / years));
+  const width = years * spacing + 2 * 120;
   const x = scaleLinear()
     .domain([start, end + 1])
     .range([120, width - 120]);
@@ -34,27 +36,41 @@ export function makeChart(items, basis, layout) {
     x: x(start + i),
   }));
 
-  // Place saved cards first. A neighbouring free slot keeps shared dates readable.
-  const lanes = { intl: [], tw: [] };
+  // Rows are indexed from the axis outwards on both sides.
+  const lanes = { above: [], below: [] };
   const cards = [];
-  for (const saved of [true, false]) {
-    for (const entry of dated) {
-      const { item, date, position } = entry;
-      if ((position != null) !== saved) continue;
-      const side = item.international ? "intl" : "tw";
-      const occupied = lanes[side];
-      const center = x(date);
+  const freeLane = (side, center, start) => {
+    let lane = start;
+    while (lanes[side][lane]?.some((other) => Math.abs(center - other) < cardWidth + 12)) lane++;
+    return lane;
+  };
+  let nextSide = "above";
+  // Keep recent cards close to the axis in the initial viewport.
+  const ordered = splitBySource
+    ? [...dated].sort((a, b) => Number(b.position != null) - Number(a.position != null))
+    : [...dated].reverse();
+  for (const { item, date, position } of ordered) {
+    const saved = position != null;
+    const center = x(date);
+    let side, lane;
+    if (splitBySource) {
+      side = item.international ? "above" : "below";
       const preferred = saved ? Math.min(10, Math.round((Math.abs(position) * 36) / laneStep)) : 0;
-      let lane = preferred;
-      while (occupied[lane]?.some((other) => Math.abs(center - other) < cardWidth + 12)) lane++;
-      (occupied[lane] ??= []).push(center);
-      cards.push({ item, center, lane, saved });
+      lane = freeLane(side, center, preferred);
+    } else {
+      const above = freeLane("above", center, 0);
+      const below = freeLane("below", center, 0);
+      side = above === below ? nextSide : above < below ? "above" : "below";
+      lane = Math.min(above, below);
+      nextSide = side === "above" ? "below" : "above";
     }
+    (lanes[side][lane] ??= []).push(center);
+    cards.push({ item, center, lane, saved, side });
   }
-  const half = Math.max(3, lanes.intl.length, lanes.tw.length) * laneStep + 56;
+  const half = Math.max(3, lanes.above.length, lanes.below.length) * laneStep + 56;
   for (const card of cards) {
     const distance = 38 + card.lane * laneStep;
-    card.top = card.item.international ? half - distance - cardHeight : half + distance;
+    card.top = card.side === "above" ? half - distance - cardHeight : half + distance;
   }
   return { cards, undated, ticks, width, height: 2 * half, axis: half };
 }
