@@ -1,0 +1,3890 @@
+{
+  "updated": "2026-11-15T10:19:27.906Z",
+  "items": [
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "37",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.825Z",
+      "name": "銀行業金融檢查手冊",
+      "full_name": null,
+      "status": "現行",
+      "category": "政策",
+      "mandatory": "強制性",
+      "passed": "2026.02.26",
+      "effective": "2026.02.26",
+      "symbol": "🟢",
+      "color": "#FF8A8A",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.feb.gov.tw/ch/home.jsp?id=279&parentpath=0,4"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "41",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.862Z",
+      "name": "保險業公司治理實務守則",
+      "full_name": null,
+      "status": "現行",
+      "category": "其他",
+      "mandatory": "非強制性",
+      "passed": "2003.12.29",
+      "effective": "2026.02.26",
+      "symbol": "🟢",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": -5.52
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://law.lia-roc.org.tw/Law/Content?lsid=FL034013"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "42",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.870Z",
+      "name": "保險業金融檢查手冊",
+      "full_name": null,
+      "status": "現行",
+      "category": "政策",
+      "mandatory": "強制性",
+      "passed": "2026.02.26",
+      "effective": "2026.02.26",
+      "symbol": "🟢",
+      "color": "#FF8A8A",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": -8.88
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.feb.gov.tw/ch/home.jsp?id=275&parentpath=0,4,256"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "19",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:26.995Z",
+      "name": "Voluntary disclosure framework for climate-related financial risks",
+      "full_name": null,
+      "status": "已通過（未生效）",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "非強制性",
+      "passed": "2025",
+      "effective": "2026",
+      "symbol": "🟡",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 7.8
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.bis.org/bcbs/publ/d597.pdf"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "3",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:26.691Z",
+      "name": "ISSA 5000(20261215-取代ISAE3410)",
+      "full_name": "ISSA 5000, General Requirements for Sustainability Assurance Engagements",
+      "status": "已通過（未生效）",
+      "category": "確信準則",
+      "mandatory": "非強制性",
+      "passed": "2024",
+      "effective": "2026",
+      "symbol": "🟡",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 1.8
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": "International Standard on Sustainability Assurance 5000, General Requirements for Sustainability Assurance Engagements | IAASBs/international-standard-sustainability-assurance-5000-general-requirements-sustainability-assurance",
+          "url": "https://www.iaasb.org/publications/international-standard-sustainability-assurance-5000-general-requirements-sustainability-assurance"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "5",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.540Z",
+      "name": "我國接軌IFRS永續揭露準則藍圖",
+      "full_name": "我國接軌IFRS永續揭露準則藍圖V",
+      "status": "現行",
+      "category": "政策",
+      "mandatory": "強制性",
+      "passed": "2023",
+      "effective": "2026",
+      "symbol": "🟢",
+      "color": "#FF8A8A",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": -1.35
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.fsc.gov.tw/uploaddowndoc?file=news/202308171508440.pdf&filedisplay=%E9%99%84%E4%BB%B61-%E6%88%91%E5%9C%8B%E6%8E%A5%E8%BB%8CIFRS%E6%B0%B8%E7%BA%8C%E6%8F%AD%E9%9C%B2%E6%BA%96%E5%89%87%E8%97%8D%E5%9C%96.pdf&flag=doc"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "18",
+      "needs_review": true,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.654Z",
+      "name": "溫室氣體排放量盤查登錄管理辦法(105.1.5發布/114.12.19修正)",
+      "full_name": "溫室氣體排放量盤查登錄管理辦法",
+      "status": "現行",
+      "category": "法規",
+      "mandatory": "強制性",
+      "passed": "2025.12.19",
+      "effective": "2025.12.19",
+      "symbol": "🟢",
+      "color": "#FF8A8A",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://oaout.moenv.gov.tw/law/LawContent.aspx?id=GL005954&kw=%E4%BA%8B%E6%A5%AD+%E6%BA%AB%E5%AE%A4%E6%B0%A3%E9%AB%94&media=print"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "24",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.708Z",
+      "name": "上市櫃公司氣候相關資訊揭露參考指引",
+      "full_name": "財團法人中華民國證券櫃檯買賣中心「上櫃公司編製與申報永續報告書作業辦法」",
+      "status": "現行",
+      "category": "法規",
+      "mandatory": "強制性",
+      "passed": "2025.05.06",
+      "effective": "2025.05.06",
+      "symbol": "🟢",
+      "color": "#FF8A8A",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.selaw.com.tw/Chinese/RegulatoryInformationResult/Article?sysNumber=LW10867058&releaseDate=2025-05-06"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "7",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.557Z",
+      "name": "臺灣總體減碳行動計畫2025",
+      "full_name": "臺灣總體減碳行動計畫2025(NDC2035)",
+      "status": "現行",
+      "category": "行動方案",
+      "mandatory": "部分強制",
+      "passed": "2025.01.23",
+      "effective": "2025.01.23",
+      "symbol": "🟢",
+      "color": "#B39DDB",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": -12.78
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": "PowerPoint 簡報",
+          "url": "https://ws.ndc.gov.tw/Download.ashx?u=LzAwMS9hZG1pbmlzdHJhdG9yLzEwL3JlbGZpbGUvMC8xNDc2Mi9kNWMxZTgwYS0zZDY3LTQ0OWItYTJlNS1hMGY5ZDgwYmMzMGIucGRm&n=MjAyNeW5tDHmnIgyM%2baXpeWFrOW4g%2b%2b8muiHuueBo%2be4vemrlOa4m%2beis%2bihjOWLleioiOeVqy5wZGY%3d&icon=.pdf"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "36(7)",
+      "needs_review": false,
+      "series": "GBP 2014",
+      "series_order": 7,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.205Z",
+      "name": "GBP 2025",
+      "full_name": "GBP 2025, Green Bond Principles 2025",
+      "status": "現行",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "非強制性",
+      "passed": "2025",
+      "effective": "2025",
+      "symbol": "🟢",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.icmagroup.org/assets/documents/Sustainable-finance/2025-updates/Green-Bond-Principles-GBP-June-2025.pdf"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "37(6)",
+      "needs_review": false,
+      "series": "SBP 2017",
+      "series_order": 6,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.263Z",
+      "name": "SBP 2025",
+      "full_name": "SBP, Social Bond Principles 2025",
+      "status": "現行",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "非強制性",
+      "passed": "2025",
+      "effective": "2025",
+      "symbol": "🟢",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.icmagroup.org/assets/documents/Sustainable-finance/2025-updates/Social-Bond-Principles-SBP-June-2025.pdf"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "39(3)",
+      "needs_review": false,
+      "series": "GLP 2018",
+      "series_order": 3,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.322Z",
+      "name": "GLP 2025",
+      "full_name": "GLP 2025, Green Loan Principles 2025",
+      "status": "現行",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "非強制性",
+      "passed": "2025",
+      "effective": "2025",
+      "symbol": "🟢",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.lsta.org/content/green-loan-principles/"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "40(2)",
+      "needs_review": false,
+      "series": "SLLP 2019",
+      "series_order": 2,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.343Z",
+      "name": "SLLP 2020",
+      "full_name": "SLLP 2020, Sustainability-Linked Loan Principles 2020",
+      "status": "現行",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "非強制性",
+      "passed": "2025",
+      "effective": "2025",
+      "symbol": "🟢",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.lsta.org/content/sustainability-linked-loan-principles-sllp/"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "43",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.391Z",
+      "name": "Guide to Transition Loans",
+      "full_name": null,
+      "status": "現行",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "非強制性",
+      "passed": "2025",
+      "effective": "2025",
+      "symbol": "🟢",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 3.78
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.lma.eu.com/application/files/8017/6121/0645/Guide_to_Transition_Loans_-_16_October_2025.pdf"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "1(2)",
+      "needs_review": false,
+      "series": "永續經濟活動認定參考指引",
+      "series_order": 2,
+      "version": "第二版",
+      "updated": "2026-11-15T10:19:27.455Z",
+      "name": "永續經濟活動認定參考指引第二版",
+      "full_name": null,
+      "status": "現行",
+      "category": "指引",
+      "mandatory": "非強制性",
+      "passed": "2024",
+      "effective": "2024.12.31",
+      "symbol": "🟢",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": -9.78
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": "永續經濟活動認定參考指引第二版",
+          "url": "https://www.fsc.gov.tw/userfiles/file/1_%E6%B0%B8%E7%BA%8C%E7%B6%93%E6%BF%9F%E6%B4%BB%E5%8B%95%E8%AA%8D%E5%AE%9A%E5%8F%83%E8%80%83%E6%8C%87%E5%BC%95%E7%AC%AC%E4%BA%8C%E7%89%88.pdf"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "22",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.689Z",
+      "name": "碳費收費辦法",
+      "full_name": null,
+      "status": "現行",
+      "category": "法規",
+      "mandatory": "強制性",
+      "passed": "2024.08.29",
+      "effective": "2024.08.29",
+      "symbol": "🟢",
+      "color": "#FF8A8A",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://oaout.moenv.gov.tw/laW/LawContent.aspx?id=GL007914"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "23",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.698Z",
+      "name": "碳費徵收對象溫室氣體減量指定目標",
+      "full_name": null,
+      "status": "現行",
+      "category": "政策",
+      "mandatory": "強制性",
+      "passed": "2024.08.29",
+      "effective": "2024.08.29",
+      "symbol": "🟢",
+      "color": "#FF8A8A",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://oaout.moenv.gov.tw/law/LawContent.aspx?id=GL007916"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "27",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.735Z",
+      "name": "上市櫃公司公司治理實務守則",
+      "full_name": null,
+      "status": "現行",
+      "category": "其他",
+      "mandatory": "非強制性",
+      "passed": "2024.08.23",
+      "effective": "2024.08.23",
+      "symbol": "🟢",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://twse-regulation.twse.com.tw/m/LawContent.aspx?FID=FL020553"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "38",
+      "needs_review": true,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.834Z",
+      "name": "金融友善服務準則",
+      "full_name": null,
+      "status": "現行",
+      "category": "準則",
+      "mandatory": null,
+      "passed": "2024.06.27",
+      "effective": "2024.06.27",
+      "symbol": "🟢",
+      "color": null,
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://acc.twsa.org.tw/"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "11(1)",
+      "needs_review": false,
+      "series": "IFRS S1 & S2",
+      "series_order": 1,
+      "version": null,
+      "updated": "2026-11-15T10:19:26.912Z",
+      "name": "IFRS S1 & S2",
+      "full_name": "IFRS S1: General Requirements for Disclosure of Sustainability-related Financial Information",
+      "status": "現行",
+      "category": "揭露標準與框架",
+      "mandatory": "非強制性",
+      "passed": "2023",
+      "effective": "2024",
+      "symbol": "🟢",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 4.38
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.ifrs.org/content/dam/ifrs/publications/pdf-standards-issb/english/2023/issued/part-a/issb-2023-a-ifrs-s1-general-requirements-for-disclosure-of-sustainability-related-financial-information.pdf?bypass=on"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "11(2)",
+      "needs_review": false,
+      "series": "IFRS S1 & S2",
+      "series_order": 2,
+      "version": null,
+      "updated": "2026-11-15T10:19:26.923Z",
+      "name": "IFRS S2",
+      "full_name": "IFRS S2: Climate-related Disclosures",
+      "status": "現行",
+      "category": "揭露標準與框架",
+      "mandatory": "非強制性",
+      "passed": "2023",
+      "effective": "2024",
+      "symbol": "🟢",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 4.38
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.ifrs.org/content/dam/ifrs/publications/pdf-standards-issb/english/2023/issued/part-a/issb-2023-a-ifrs-s2-climate-related-disclosures.pdf?bypass=on"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "22",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.023Z",
+      "name": "Environmental Delegated Act",
+      "full_name": null,
+      "status": "現行",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "部分強制",
+      "passed": "2023",
+      "effective": "2024",
+      "symbol": "🟢",
+      "color": "#B39DDB",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 9.06
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://finance.ec.europa.eu/regulation-and-supervision/financial-services-legislation/implementing-and-delegated-acts/taxonomy-regulation_en"
+        },
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://finance.ec.europa.eu/regulation-and-supervision/financial-services-legislation/implementing-and-delegated-acts/taxonomy-regulation_en#environmental"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "24",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.040Z",
+      "name": "CSDDD",
+      "full_name": "CSDDD, Corporate Sustainability Due Diligence Directive",
+      "status": "現行",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "強制性",
+      "passed": "2024",
+      "effective": "2024",
+      "symbol": "🟢",
+      "color": "#FF8A8A",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 8.64
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://commission.europa.eu/topics/business-and-industry/doing-business-eu/sustainability-due-diligence-responsible-business/corporate-sustainability-due-diligence_en"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "41(3)",
+      "needs_review": false,
+      "series": "SLBP 2020",
+      "series_order": 3,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.373Z",
+      "name": "SLBP 2024",
+      "full_name": "SLBP 2024, Sustainability-Linked Bond Principles 2024",
+      "status": "現行",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "非強制性",
+      "passed": "2024",
+      "effective": "2024",
+      "symbol": "🟢",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.icmagroup.org/assets/documents/Sustainable-finance/2024-updates/Sustainability-Linked-Bond-Principles-June-2024.pdf"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "2(4)",
+      "needs_review": true,
+      "series": "綠色金融行動方案",
+      "series_order": 4,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.493Z",
+      "name": "綠色及轉型金融行動方案",
+      "full_name": null,
+      "status": "現行",
+      "category": "行動方案",
+      "mandatory": "強制性",
+      "passed": "2024",
+      "effective": "2024.01",
+      "symbol": "🟢",
+      "color": "#FF8A8A",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": -12.78
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": "綠色及轉型金融行動方案",
+          "url": "https://www.fsc.gov.tw/websitedowndoc?file=chfsc/202411011142040.pdf&filedisplay=%E7%B6%A0%E8%89%B2%E5%8F%8A%E8%BD%89%E5%9E%8B%E9%87%91%E8%9E%8D%E8%A1%8C%E5%8B%95%E6%96%B9%E6%A1%88.pdf"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "12",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.601Z",
+      "name": "氣候變遷因應法施行細則",
+      "full_name": null,
+      "status": "現行",
+      "category": "法規",
+      "mandatory": "強制性",
+      "passed": "2023.12.29",
+      "effective": "2023.12.29",
+      "symbol": "🟢",
+      "color": "#FF8A8A",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": "法規內容-氣候變遷因應法施行細則",
+          "url": "https://oaout.moenv.gov.tw/law/LawContent.aspx?id=GL005953"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "17",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.645Z",
+      "name": "溫室氣體自願減量專案管理辦法",
+      "full_name": null,
+      "status": "現行",
+      "category": "法規",
+      "mandatory": "部分強制",
+      "passed": "2023.10.12",
+      "effective": "2023.10.12",
+      "symbol": "🟢",
+      "color": "#B39DDB",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": "環境部主管法規共用系統-法規內容-溫室氣體自願減量專案管理辦法",
+          "url": "https://oaout.moenv.gov.tw/law/LawContent.aspx?id=GL007885"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "21",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.679Z",
+      "name": "溫室氣體排放量增量抵換管理辦法",
+      "full_name": null,
+      "status": "現行",
+      "category": "法規",
+      "mandatory": "強制性",
+      "passed": "2023.10.12",
+      "effective": "2023.10.12",
+      "symbol": "🟢",
+      "color": "#FF8A8A",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=O0020136"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "14",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.619Z",
+      "name": "國家氣候變遷調適行動計畫",
+      "full_name": null,
+      "status": "現行",
+      "category": "行動方案",
+      "mandatory": "部分強制",
+      "passed": "2023.10.04",
+      "effective": "2023.10.04",
+      "symbol": "🟢",
+      "color": "#B39DDB",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.cca.gov.tw/information-service/info/3824.html"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "30",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.094Z",
+      "name": "ESRD",
+      "full_name": "ESRD, European Sustainability Reporting Standards",
+      "status": "現行",
+      "category": "揭露標準與框架",
+      "mandatory": "強制性",
+      "passed": "2023.07.31",
+      "effective": "2023.07.31",
+      "symbol": "🟢",
+      "color": "#FF8A8A",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 5.22
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023R2772"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "39",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.843Z",
+      "name": "銀行業TCFD揭露建議書",
+      "full_name": "氣候相關財務揭露範例(銀行業)",
+      "status": "現行",
+      "category": "指引",
+      "mandatory": "準強制",
+      "passed": "2022.06",
+      "effective": "2023.06",
+      "symbol": "🟢",
+      "color": "#FFD54F",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": -6.36
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": "氣候相關財務揭露範例（銀行業）",
+          "url": "https://dsp.tpex.org.tw/storage/csr/%E9%8A%80%E8%A1%8C%E6%A5%ADTCFD%E6%8F%AD%E9%9C%B2%E7%AF%84%E4%BE%8B.pdf"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "34",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.130Z",
+      "name": "CBAM",
+      "full_name": "CBAM, Carbon Border Adjustment Mechanism",
+      "status": "現行",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "強制性",
+      "passed": "2023.04.25",
+      "effective": "2023.05.17",
+      "symbol": "🟢",
+      "color": "#FF8A8A",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 7.14
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023R0956"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "4",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.531Z",
+      "name": "上市櫃公司永續發展行動方案2023",
+      "full_name": null,
+      "status": "現行",
+      "category": "行動方案",
+      "mandatory": "部分強制",
+      "passed": "2023",
+      "effective": "2023.03.28",
+      "symbol": "🟢",
+      "color": "#B39DDB",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": -13.62
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.fsc.gov.tw/uploaddowndoc?file=news/202303290815110.pdf&filedisplay=%E4%B8%8A%E5%B8%82%E6%AB%83%E5%85%AC%E5%8F%B8%E6%B0%B8%E7%BA%8C%E7%99%BC%E5%B1%95%E8%A1%8C%E5%8B%95%E6%96%B9%E6%A1%88.pdf&flag=doc"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "11",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.592Z",
+      "name": "氣候變遷因應法",
+      "full_name": null,
+      "status": "現行",
+      "category": "法規",
+      "mandatory": "強制性",
+      "passed": "2023.02.15",
+      "effective": "2023.02.15",
+      "symbol": "🟢",
+      "color": "#FF8A8A",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": "法規內容-氣候變遷因應法",
+          "url": "https://oaout.moenv.gov.tw/law/LawContent.aspx?id=GL005511"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "29",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.085Z",
+      "name": "CSRD",
+      "full_name": "CSRD, Corporate Sustainability Reporting Directive",
+      "status": "現行",
+      "category": "揭露標準與框架",
+      "mandatory": "強制性",
+      "passed": "2022.11.28",
+      "effective": "2023.01.05",
+      "symbol": "🟢",
+      "color": "#FF8A8A",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 4.8
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022L2464"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "37(5)",
+      "needs_review": false,
+      "series": "SBP 2017",
+      "series_order": 5,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.253Z",
+      "name": "SBP 2023",
+      "full_name": "SBP 2023, Social Bond Principles 2023",
+      "status": "失效／被取代",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "非強制性",
+      "passed": "2023",
+      "effective": "2023",
+      "symbol": "🔴",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.icmagroup.org/assets/documents/Sustainable-finance/2023-updates/Social-Bond-Principles-SBP-June-2023-220623.pdf"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "41(2)",
+      "needs_review": false,
+      "series": "SLBP 2020",
+      "series_order": 2,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.362Z",
+      "name": "SLBP 2023",
+      "full_name": "SLBP 2023, Sustainability-Linked Bond Principles 2023",
+      "status": "失效／被取代",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "非強制性",
+      "passed": "2023",
+      "effective": "2023",
+      "symbol": "🔴",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.icmagroup.org/assets/documents/Sustainable-finance/2023-updates/Sustainability-Linked-Bond-Principles-June-2023-220623.pdf"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "9(6)",
+      "needs_review": false,
+      "series": "GRI Guidelines G1",
+      "series_order": 6,
+      "version": null,
+      "updated": "2026-11-15T10:19:26.876Z",
+      "name": "GRI Standards",
+      "full_name": "GRI Standards 2021",
+      "status": "現行",
+      "category": "揭露標準與框架",
+      "mandatory": "非強制性",
+      "passed": "2021",
+      "effective": "2023",
+      "symbol": "🟢",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 4.8
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.globalreporting.org/how-to-use-the-gri-standards/gri-standards-traditional-chinese-translations/"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "1(1)",
+      "needs_review": false,
+      "series": "永續經濟活動認定參考指引",
+      "series_order": 1,
+      "version": "第一版",
+      "updated": "2026-11-15T10:19:27.444Z",
+      "name": "永續經濟活動認定參考指引第一版",
+      "full_name": null,
+      "status": "失效／被取代",
+      "category": "指引",
+      "mandatory": "非強制性",
+      "passed": "2022",
+      "effective": "2022.12.08",
+      "symbol": "🔴",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": -10.2
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://ws.moi.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNDAwL3JlbGZpbGUvOTAwOS8yNzcxNDAvODcyYmViZmYtNGJkOS00YzZlLTg1NGMtYTE2MWVkZDUyNzZkLnBkZg%3d%3d&n=6ZmE5Lu2MeawuOe6jOe2k%2ba%2fn%2ba0u%2bWLleiqjeWumuWPg%2biAg%2baMh%2bW8lS5wZGY%3d"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "2(3)",
+      "needs_review": false,
+      "series": "綠色金融行動方案",
+      "series_order": 3,
+      "version": "3.0",
+      "updated": "2026-11-15T10:19:27.484Z",
+      "name": "綠色金融行動方案3.0",
+      "full_name": null,
+      "status": "現行",
+      "category": "行動方案",
+      "mandatory": "非強制性",
+      "passed": "2022",
+      "effective": "2022.09",
+      "symbol": "🟢",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": -13.2
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": "綠色金融行動方案3.0",
+          "url": "https://www.fsc.gov.tw/websitedowndoc?file=chfsc/202209281336330.pdf&filedisplay=%E7%B6%A0%E8%89%B2%E9%87%91%E8%9E%8D%E8%A1%8C%E5%8B%95%E6%96%B9%E6%A1%883.0.pdf"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "33",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.790Z",
+      "name": "金融服務業公平待客原則",
+      "full_name": null,
+      "status": "現行",
+      "category": "其他",
+      "mandatory": "非強制性",
+      "passed": "2022.05.12",
+      "effective": "2022.05.12",
+      "symbol": "🟢",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://law.fsc.gov.tw/LawContent.aspx?id=GL001766"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "13",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.610Z",
+      "name": "臺灣2050淨零排放路徑及策略",
+      "full_name": null,
+      "status": "現行",
+      "category": "政策",
+      "mandatory": "強制性",
+      "passed": "2022.03.30",
+      "effective": "2022.03.30",
+      "symbol": "🟢",
+      "color": "#FF8A8A",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": "2050淨零排放路徑",
+          "url": "https://ncsd.ndc.gov.tw/Fore/nsdn/about0/2050Path"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "6",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.548Z",
+      "name": "臺灣2050淨零排放路徑及策略總說明",
+      "full_name": null,
+      "status": "現行",
+      "category": "政策",
+      "mandatory": "非強制性",
+      "passed": "2022.03.30",
+      "effective": "2022.03.30",
+      "symbol": "🟢",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": -13.2
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": "2050淨零排放路徑",
+          "url": "https://ncsd.ndc.gov.tw/Fore/nsdn/about0/2050Path"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "12",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:26.933Z",
+      "name": "International IR Framework",
+      "full_name": null,
+      "status": "現行",
+      "category": "揭露標準與框架",
+      "mandatory": "非強制性",
+      "passed": "2013",
+      "effective": "2022",
+      "symbol": "🟢",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 4.38
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.ifrs.org/content/dam/ifrs/integrated-reporting/framework-and-translations/ir-framework-trad-chin-final.pdf"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "17",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:26.978Z",
+      "name": "Principles for the effective management and supervision of climate-related financial risks",
+      "full_name": null,
+      "status": "現行",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "非強制性",
+      "passed": "2022",
+      "effective": "2022",
+      "symbol": "🟢",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 8.22
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.bis.org/bcbs/publ/d532.pdf"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "18",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:26.986Z",
+      "name": "Frequently asked questions on climate-related financial risks (FAQs)",
+      "full_name": null,
+      "status": "現行",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "非強制性",
+      "passed": "2022",
+      "effective": "2022",
+      "symbol": "🟢",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 7.38
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.bis.org/bcbs/publ/d543.pdf"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "21",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.012Z",
+      "name": "Climate Delegated Act",
+      "full_name": null,
+      "status": "現行",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "部分強制",
+      "passed": "2021",
+      "effective": "2022",
+      "symbol": "🟢",
+      "color": "#B39DDB",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 6.96
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R1214"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "36(6)",
+      "needs_review": false,
+      "series": "GBP 2014",
+      "series_order": 6,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.195Z",
+      "name": "GBP 2022",
+      "full_name": "GBP 2022, Green Bond Principles 2022",
+      "status": "失效／被取代",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "非強制性",
+      "passed": "2022",
+      "effective": "2022",
+      "symbol": "🔴",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.icmagroup.org/assets/documents/Sustainable-finance/2022-updates/Green-Bond-Principles-June-2022-060623.pdf"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "37(4)",
+      "needs_review": false,
+      "series": "SBP 2017",
+      "series_order": 4,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.243Z",
+      "name": "SBP 2022",
+      "full_name": "SBP 2022, Social Bond Principles 2022",
+      "status": "失效／被取代",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "非強制性",
+      "passed": "2022",
+      "effective": "2022",
+      "symbol": "🔴",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.icmagroup.org/assets/documents/Sustainable-finance/2022-updates/Social-Bond-Principles_June-2022-280622.pdf"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "30",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.763Z",
+      "name": "永續金融先行者聯盟",
+      "full_name": null,
+      "status": "現行",
+      "category": "其他",
+      "mandatory": "準強制",
+      "passed": "2022",
+      "effective": "2022",
+      "symbol": "🟢",
+      "color": "#FFD54F",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.facebook.com/sustainablefinance.tw/"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "8",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.566Z",
+      "name": "本國銀行氣候風險財務揭露指引",
+      "full_name": null,
+      "status": "現行",
+      "category": "指引",
+      "mandatory": "準強制",
+      "passed": "2021.11.30",
+      "effective": "2022",
+      "symbol": "🟢",
+      "color": "#FFD54F",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": -7.2
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": "uploaddowndoc",
+          "url": "https://www.fsc.gov.tw/uploaddowndoc?file=news/202111301608270.pdf&filedisplay=%E9%99%84%E4%BB%B6+-+%E6%9C%AC%E5%9C%8B%E9%8A%80%E8%A1%8C%E6%B0%A3%E5%80%99%E9%A2%A8%E9%9A%AA%E8%B2%A1%E5%8B%99%E6%8F%AD%E9%9C%B2%E6%8C%87%E5%BC%95.pdf&flag=doc"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "31",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.772Z",
+      "name": "金融檢查重點說明（年度）",
+      "full_name": null,
+      "status": "現行",
+      "category": "政策",
+      "mandatory": "非強制性",
+      "passed": "2021.12.11",
+      "effective": "2021.12.11",
+      "symbol": "🟢",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0,2&mcustomize=news_view.jsp&dataserno=202512180001&dtable=News"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "45",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.897Z",
+      "name": "永續發展債券作業要點",
+      "full_name": null,
+      "status": "現行",
+      "category": "法規",
+      "mandatory": "準強制",
+      "passed": "2021.04.27",
+      "effective": "2021.04.27",
+      "symbol": "🟢",
+      "color": "#FFD54F",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": -3.84
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.selaw.com.tw/Chinese/RegulatoryInformationResult/Article?isIntegratedSearch=True&sysNumber=LW11001272&searchString1=%E7%B6%A0%E8%89%B2"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "10(2)",
+      "needs_review": false,
+      "series": "2017 TCFD Annex",
+      "series_order": 2,
+      "version": null,
+      "updated": "2026-11-15T10:19:26.900Z",
+      "name": "2021 TCFD Annex",
+      "full_name": "2021 TCFD Annex, Annex: Implementing the Recommendations of the Task Force on Climate-related Financial Disclosures",
+      "status": "失效／被取代",
+      "category": "揭露標準與框架",
+      "mandatory": "非強制性",
+      "passed": "2021",
+      "effective": "2021",
+      "symbol": "🔴",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 5.22
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.fsb-tcfd.org/publications/"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "38(3)",
+      "needs_review": false,
+      "series": "SBG 2017",
+      "series_order": 3,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.292Z",
+      "name": "SBG 2021",
+      "full_name": "SBG 2021, Sustainability Bond Guidelines 2021",
+      "status": "現行",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "非強制性",
+      "passed": "2021",
+      "effective": "2021",
+      "symbol": "🟢",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.icmagroup.org/assets/documents/Sustainable-finance/2021-updates/Sustainability-Bond-Guidelines-June-2021-140621.pdf"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "39(2)",
+      "needs_review": false,
+      "series": "GLP 2018",
+      "series_order": 2,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.312Z",
+      "name": "GLP 2021",
+      "full_name": "GLP 2021, Green Loan Principles 2021",
+      "status": "失效／被取代",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "非強制性",
+      "passed": "2021",
+      "effective": "2021",
+      "symbol": "🔴",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://greenfinanceportal.env.go.jp/pdf/Green_Loan_Principles_Feb2021_V04.pdf"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "42",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.382Z",
+      "name": "SLP",
+      "full_name": "SLP, Social Loan Principles",
+      "status": "現行",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "準強制",
+      "passed": "2021",
+      "effective": "2021",
+      "symbol": "🟢",
+      "color": "#FFD54F",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 8.82
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.lsta.org/content/social-loan-principles-slp/"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "7",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:26.788Z",
+      "name": "AA1000AS v3.",
+      "full_name": "AA1000AS v3., AA1000 Assurance Standard",
+      "status": "現行",
+      "category": "確信準則",
+      "mandatory": "非強制性",
+      "passed": "2020",
+      "effective": "2021",
+      "symbol": "🟢",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 2.22
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": "AA1000 Assurance Standard (AA1000AS) | Sustainability Assurance",
+          "url": "https://www.accountability.org/standards/aa1000-assurance-standard"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "3(3)",
+      "needs_review": false,
+      "series": "永續公司治理藍圖",
+      "series_order": 3,
+      "version": "3.0",
+      "updated": "2026-11-15T10:19:27.521Z",
+      "name": "永續公司治理3.0",
+      "full_name": "公司治理3.0(2021~23)",
+      "status": "現行",
+      "category": "政策",
+      "mandatory": "部分強制",
+      "passed": "2021",
+      "effective": "2021",
+      "symbol": "🟢",
+      "color": "#B39DDB",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": -0.93
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": "「公司治理3.0- 永續發展藍圖」",
+          "url": "https://www.fsc.gov.tw/fckdowndoc?file=/%E5%85%AC%E5%8F%B8%E6%B2%BB%E7%90%863_0-%E6%B0%B8%E7%BA%8C%E7%99%BC%E5%B1%95%E8%97%8D%E5%9C%96.pdf&flag=doc"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "2(2)",
+      "needs_review": false,
+      "series": "綠色金融行動方案",
+      "series_order": 2,
+      "version": "2.0",
+      "updated": "2026-11-15T10:19:27.474Z",
+      "name": "綠色金融行動方案2.0",
+      "full_name": null,
+      "status": "失效／被取代",
+      "category": "行動方案",
+      "mandatory": "非強制性",
+      "passed": "2020",
+      "effective": "2020.08",
+      "symbol": "🔴",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": -12.78
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": "綠色金融行動方案2.0",
+          "url": "https://www.fsc.gov.tw/websitedowndoc?file=chfsc/202104191513590.pdf&filedisplay=%E7%B6%A0%E8%89%B2%E9%87%91%E8%9E%8D%E8%A1%8C%E5%8B%95%E6%96%B9%E6%A1%882.0.pdf"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "20",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.004Z",
+      "name": "Taxonomy Regulation (TR)",
+      "full_name": null,
+      "status": "現行",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "部分強制",
+      "passed": "2020",
+      "effective": "2020",
+      "symbol": "🟢",
+      "color": "#B39DDB",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 8.64
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://eur-lex.europa.eu/eli/reg/2020/852/oj/eng"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "23",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.031Z",
+      "name": "EU Taxonomy",
+      "full_name": null,
+      "status": "現行",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "強制性",
+      "passed": "2020",
+      "effective": "2020",
+      "symbol": "🟢",
+      "color": "#FF8A8A",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 6.54
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://finance.ec.europa.eu/sustainable-finance/tools-and-standards/eu-taxonomy-sustainable-activities_en"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "37(3)",
+      "needs_review": false,
+      "series": "SBP 2017",
+      "series_order": 3,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.234Z",
+      "name": "SBP 2020",
+      "full_name": "SBP 2020, Social Bond Principles 2020",
+      "status": "失效／被取代",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "非強制性",
+      "passed": "2020",
+      "effective": "2020",
+      "symbol": "🔴",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.icmagroup.org/assets/documents/Regulatory/Green-Bonds/June-2020/Social-Bond-PrinciplesJune-2020-090620.pdf"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "41(1)",
+      "needs_review": false,
+      "series": "SLBP 2020",
+      "series_order": 1,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.352Z",
+      "name": "SLBP 2020",
+      "full_name": "SLBP 2020, Sustainability-Linked Bond Principles 2020",
+      "status": "失效／被取代",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "強制性",
+      "passed": "2020",
+      "effective": "2020",
+      "symbol": "🔴",
+      "color": "#FF8A8A",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 4.2
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.icmagroup.org/assets/documents/Regulatory/Green-Bonds/June-2020/Sustainability-Linked-Bond-Principles-June-2020-171120.pdf"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "28",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.076Z",
+      "name": "European Green Deal",
+      "full_name": "European green deal",
+      "status": "現行",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "部分強制",
+      "passed": "2019.12.11",
+      "effective": "2019.12.11",
+      "symbol": "🟢",
+      "color": "#B39DDB",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 7.8
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:52019DC0640"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "25",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.717Z",
+      "name": "上市櫃公司誠信經營守則",
+      "full_name": null,
+      "status": "現行",
+      "category": "其他",
+      "mandatory": "準強制",
+      "passed": "2019.05.23",
+      "effective": "2019.05.23",
+      "symbol": "🟢",
+      "color": "#FFD54F",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://twse-regulation.twse.com.tw/m/LawContent.aspx?FID=FL055768"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "16",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:26.969Z",
+      "name": "PRB",
+      "full_name": "PRB, Principles for Responsible Banking",
+      "status": "現行",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "準強制",
+      "passed": "2019",
+      "effective": "2019",
+      "symbol": "🟢",
+      "color": "#FFD54F",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 7.8
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.unepfi.org/banking/bankingprinciples/"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "40(1)",
+      "needs_review": false,
+      "series": "SLLP 2019",
+      "series_order": 1,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.332Z",
+      "name": "SLLP 2019",
+      "full_name": "SLLP 2019, Sustainability-Linked Loan Principles 2019",
+      "status": "失效／被取代",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "非強制性",
+      "passed": "2019",
+      "effective": "2019",
+      "symbol": "🔴",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 8.4
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.icmagroup.org/assets/documents/Regulatory/Green-Bonds/LMASustainabilityLinkedLoanPrinciples-270919.pdf"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "33",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.121Z",
+      "name": "ISO 14064-1",
+      "full_name": "ISO 14064-1, Greenhouse gases — Part 1: Specification with guidance at the organization level for quantification and reporting of greenhouse gas emissions and removals",
+      "status": "現行",
+      "category": "揭露標準與框架",
+      "mandatory": "非強制性",
+      "passed": "2018.12.19",
+      "effective": "2018.12.19",
+      "symbol": "🟢",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 5.88
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://cdn.standards.iteh.ai/samples/66453/376be09b95704a2b91271e1587a2f000/ISO-14064-1-2018.pdf"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "47",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.427Z",
+      "name": "Nagoya – Kuala Lumpur Supplementary Protocol",
+      "full_name": null,
+      "status": "現行",
+      "category": "國際公約",
+      "mandatory": "準強制",
+      "passed": "2020.10.15",
+      "effective": "2018.03.05",
+      "symbol": "🟢",
+      "color": "#FFD54F",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://bch.cbd.int/protocol/supplementary"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "13",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:26.942Z",
+      "name": "SASB Standards",
+      "full_name": null,
+      "status": "現行",
+      "category": "揭露標準與框架",
+      "mandatory": "非強制性",
+      "passed": "2018",
+      "effective": "2018",
+      "symbol": "🟢",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 5.64
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://sasb.ifrs.org/archive/standard-setting/"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "36(5)",
+      "needs_review": false,
+      "series": "GBP 2014",
+      "series_order": 5,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.186Z",
+      "name": "GBP 2018",
+      "full_name": "GBP 2018, Green Bond Principles 2018",
+      "status": "失效／被取代",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "非強制性",
+      "passed": "2018",
+      "effective": "2018",
+      "symbol": "🔴",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.icmagroup.org/assets/green-bond-principles-june-2018-140618-v2.pdf"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "37(2)",
+      "needs_review": false,
+      "series": "SBP 2017",
+      "series_order": 2,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.224Z",
+      "name": "SBP 2018",
+      "full_name": "SBP 2018, Social Bond Principles 2018",
+      "status": "失效／被取代",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "非強制性",
+      "passed": "2018",
+      "effective": "2018",
+      "symbol": "🔴",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.icmagroup.org/assets/documents/Regulatory/Green-Bonds/June-2018/Social-Bond-Principles---June-2018-140618-WEB.pdf"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "38(2)",
+      "needs_review": false,
+      "series": "SBG 2017",
+      "series_order": 2,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.282Z",
+      "name": "SBG 2018",
+      "full_name": "SBG 2018, Sustainability Bond Guidelines 2018",
+      "status": "失效／被取代",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "非強制性",
+      "passed": "2018",
+      "effective": "2018",
+      "symbol": "🔴",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.icmagroup.org/assets/documents/Regulatory/Green-Bonds/June-2018/Sustainability-Bond-Guidelines---June-2018-140618-WEB.pdf"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "39(1)",
+      "needs_review": false,
+      "series": "GLP 2018",
+      "series_order": 1,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.303Z",
+      "name": "GLP 2018",
+      "full_name": "GLP 2018, Green Loan Principles 2018",
+      "status": "失效／被取代",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "非強制性",
+      "passed": "2018",
+      "effective": "2018",
+      "symbol": "🔴",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 4.62
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.icmagroup.org/assets/documents/Regulatory/Green-Bonds/LMA_Green_Loan_Principles_Booklet-220318.pdf"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "6",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:26.768Z",
+      "name": "AA1000AP",
+      "full_name": "AA1000AP, AA1000 AccountAbility Principles Standard",
+      "status": "現行",
+      "category": "確信準則",
+      "mandatory": "非強制性",
+      "passed": "2018",
+      "effective": "2018",
+      "symbol": "🟢",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 1.8
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": "AA1000 AccountAbility Principles | Sustainability Accountability Standard",
+          "url": "https://www.accountability.org/standards/aa1000-accountability-principles"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "3(2)",
+      "needs_review": false,
+      "series": "永續公司治理藍圖",
+      "series_order": 2,
+      "version": "2.0",
+      "updated": "2026-11-15T10:19:27.512Z",
+      "name": "永續公司治理藍圖2.0",
+      "full_name": "新版公司治理藍圖2.0(2018~20)",
+      "status": "失效／被取代",
+      "category": "政策",
+      "mandatory": "部分強制",
+      "passed": "2018",
+      "effective": "2018",
+      "symbol": "🔴",
+      "color": "#B39DDB",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": -1.35
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": "新版公司治理藍圖(2018~2020)",
+          "url": "https://www.fsc.gov.tw/fckdowndoc?file=/%E6%96%B0%E7%89%88%E5%85%AC%E5%8F%B8%E6%B2%BB%E7%90%86%E8%97%8D%E5%9C%96(2018~2020)20180328(2).pdf&flag=doc"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "2(1)",
+      "needs_review": false,
+      "series": "綠色金融行動方案",
+      "series_order": 1,
+      "version": "1.0",
+      "updated": "2026-11-15T10:19:27.463Z",
+      "name": "綠色金融行動方案1.0",
+      "full_name": null,
+      "status": "失效／被取代",
+      "category": "行動方案",
+      "mandatory": "非強制性",
+      "passed": "2017",
+      "effective": "2017.10",
+      "symbol": "🔴",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": -13.2
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": "綠色金融行動方案",
+          "url": "https://www.fsc.gov.tw/websitedowndoc?file=chfsc/202510171142420.pdf&filedisplay=%E7%B6%A0%E8%89%B2%E9%87%91%E8%9E%8D%E8%A1%8C%E5%8B%95%E6%96%B9%E6%A1%881.0.pdf"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "10(1)",
+      "needs_review": false,
+      "series": "2017 TCFD Annex",
+      "series_order": 1,
+      "version": null,
+      "updated": "2026-11-15T10:19:26.889Z",
+      "name": "2017 TCFD Annex",
+      "full_name": "2017 TCFD Annex, Annex: Implementing the Recommendations of the Task Force on Climate-related Financial Disclosures",
+      "status": "失效／被取代",
+      "category": "揭露標準與框架",
+      "mandatory": "非強制性",
+      "passed": "2017",
+      "effective": "2017",
+      "symbol": "🔴",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 4.38
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": "Implementing the Recommendations of the Task Force on Climate-related Financial Disclosures",
+          "url": "https://assets.bbhub.io/company/sites/60/2021/07/2021-TCFD-Implementing_Guidance.pdf"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "27",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.067Z",
+      "name": "NFRD",
+      "full_name": "NFRD, Non-Financial Reporting Directive",
+      "status": "失效／被取代",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "強制性",
+      "passed": "2014",
+      "effective": "2017",
+      "symbol": "🔴",
+      "color": "#FF8A8A",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 8.22
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2021/654213/EPRS_BRI(2021)654213_EN.pdf"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "36(4)",
+      "needs_review": false,
+      "series": "GBP 2014",
+      "series_order": 4,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.176Z",
+      "name": "GBP 2017",
+      "full_name": "GBP 2017, Green Bond Principles 2017",
+      "status": "失效／被取代",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "非強制性",
+      "passed": "2017",
+      "effective": "2017",
+      "symbol": "🔴",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.icmagroup.org/assets/documents/Regulatory/Green-Bonds/GreenBondsBrochure-JUNE2017.pdf"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "37(1)",
+      "needs_review": false,
+      "series": "SBP 2017",
+      "series_order": 1,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.214Z",
+      "name": "SBP 2017",
+      "full_name": "SBP 2017, Social Bond Principles 2017",
+      "status": "失效／被取代",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "非強制性",
+      "passed": "2017",
+      "effective": "2017",
+      "symbol": "🔴",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 5.04
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.icmagroup.org/assets/documents/Regulatory/Green-Bonds/SocialBondsBrochure-JUNE2017.pdf"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "38(1)",
+      "needs_review": false,
+      "series": "SBG 2017",
+      "series_order": 1,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.273Z",
+      "name": "SBG 2017",
+      "full_name": "SBG 2017, Sustainability Bond Guidelines 2017",
+      "status": "失效／被取代",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "非強制性",
+      "passed": "2017",
+      "effective": "2017",
+      "symbol": "🔴",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 7.98
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.icmagroup.org/assets/documents/Regulatory/Green-Bonds/SustainabilityBondGuidelines-JUNE2017.pdf"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "36",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.816Z",
+      "name": "銀行業建立風險導向內部稽核制度實務守則",
+      "full_name": null,
+      "status": "現行",
+      "category": "法規",
+      "mandatory": "強制性",
+      "passed": "2016.07.08",
+      "effective": "2016.07.08",
+      "symbol": "🟢",
+      "color": "#FF8A8A",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.rootlaw.com.tw/LawArticle.aspx?LawID=A040390071000900-1050708"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "20",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.671Z",
+      "name": "氣候變遷因應法施行細則",
+      "full_name": null,
+      "status": "失效／被取代",
+      "category": "法規",
+      "mandatory": "強制性",
+      "passed": "2016.01.06",
+      "effective": "2016.01.06",
+      "symbol": "🔴",
+      "color": "#FF8A8A",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=O0020103"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "19",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.662Z",
+      "name": "溫室氣體排放量盤查登錄及查驗管理辦法",
+      "full_name": null,
+      "status": "現行",
+      "category": "法規",
+      "mandatory": "強制性",
+      "passed": "2016.01.05",
+      "effective": "2016.01.05",
+      "symbol": "🟢",
+      "color": "#FF8A8A",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=O0020102"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "36(3)",
+      "needs_review": false,
+      "series": "GBP 2014",
+      "series_order": 3,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.166Z",
+      "name": "GBP 2016",
+      "full_name": "GBP 2016, Green Bond Principles 2016",
+      "status": "失效／被取代",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "非強制性",
+      "passed": "2016",
+      "effective": "2016",
+      "symbol": "🔴",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.icmagroup.org/assets/documents/Regulatory/Green-Bonds/GBP-2016-Final-16-June-2016.pdf"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "5",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:26.756Z",
+      "name": "Paris Agreement",
+      "full_name": null,
+      "status": "現行",
+      "category": "國際公約",
+      "mandatory": "準強制",
+      "passed": "2015",
+      "effective": "2016",
+      "symbol": "🟢",
+      "color": "#FFD54F",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 10.8
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://unfccc.int/process-and-meetings/the-paris-agreement"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "9(5)",
+      "needs_review": false,
+      "series": "GRI Guidelines G1",
+      "series_order": 5,
+      "version": null,
+      "updated": "2026-11-15T10:19:26.865Z",
+      "name": "GRI Standards",
+      "full_name": "GRI Standards 2016",
+      "status": "失效／被取代",
+      "category": "揭露標準與框架",
+      "mandatory": "非強制性",
+      "passed": "2016",
+      "effective": "2016",
+      "symbol": "🔴",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 5.22
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": "GRI - Who we are",
+          "url": "https://www.globalreporting.org/about-gri/vision-mission-and-history/"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "16",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.636Z",
+      "name": "溫室氣體抵換專案管理辦法",
+      "full_name": null,
+      "status": "現行",
+      "category": "法規",
+      "mandatory": "強制性",
+      "passed": "2015.12.31",
+      "effective": "2015.12.31",
+      "symbol": "🟢",
+      "color": "#FF8A8A",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": "法規內容-溫室氣體抵換專案管理辦法",
+          "url": "https://oaout.moenv.gov.tw/law/LawContent.aspx?id=GL006015"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "34",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.799Z",
+      "name": "金融服務業公平待客原則評核制度",
+      "full_name": null,
+      "status": "現行",
+      "category": "政策",
+      "mandatory": "準強制",
+      "passed": "2015.12.31",
+      "effective": "2015.12.31",
+      "symbol": "🟢",
+      "color": "#FFD54F",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.fsc.gov.tw/ch/home.jsp?id=953&parentpath=0,5,943"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "46",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.906Z",
+      "name": "國際審計與確信準則第 3000 號（ISAE 3000）",
+      "full_name": null,
+      "status": "現行",
+      "category": "其他",
+      "mandatory": "準強制",
+      "passed": "2013.12",
+      "effective": "2015.12.15",
+      "symbol": "🟢",
+      "color": "#FFD54F",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": -14.34
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.ardf.org.tw/html/opinion/au/3000.pdf"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "15",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.627Z",
+      "name": "溫管法",
+      "full_name": "溫室氣體減量及管理法",
+      "status": "已廢止",
+      "category": "法規",
+      "mandatory": "強制性",
+      "passed": "2015.07.01",
+      "effective": "2015.07.01",
+      "symbol": "⚫",
+      "color": "#FF8A8A",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": "溫室氣體減量及管理法（六章、��條文）",
+          "url": "https://service.cca.gov.tw/File/Get/cca/zh-tw/Yut4R0X3cGPeg5h"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "1",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:26.575Z",
+      "name": "ISAE 3000 (Revised)",
+      "full_name": "ISAE 3000 (Revised), Assurance Engagements Other than Audits or Reviews of Historical Financial Information",
+      "status": "現行",
+      "category": "確信準則",
+      "mandatory": "非強制性",
+      "passed": "2013",
+      "effective": "2015",
+      "symbol": "🟢",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 1.8
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": "International Standard on Assurance Engagements (ISAE) 3000 Revised, Assurance Engagements Other than Audits or Reviews of Historical Financial Information | IAASB",
+          "url": "https://www.iaasb.org/publications/international-standard-assurance-engagements-isae-3000-revised-assurance-engagements-other-audits-or"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "15",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:26.961Z",
+      "name": "SDGs",
+      "full_name": "SDGs, 17 Sustainable Development Goals",
+      "status": "現行",
+      "category": "國際公約",
+      "mandatory": "非強制性",
+      "passed": "2015",
+      "effective": "2015",
+      "symbol": "🟢",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 11.22
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://sdgs.un.org/goals"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "36(2)",
+      "needs_review": false,
+      "series": "GBP 2014",
+      "series_order": 2,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.157Z",
+      "name": "GBP 2015",
+      "full_name": "GBP 2015, Green Bond Principles 2015",
+      "status": "失效／被取代",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "非強制性",
+      "passed": "2015",
+      "effective": "2015",
+      "symbol": "🔴",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.icmagroup.org/assets/documents/Regulatory/Green-Bonds/GBP_2015_27-March.pdf"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "8",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:26.806Z",
+      "name": "AA1000SES",
+      "full_name": "AA1000SES, AA1000 Stakeholder Engagement Standard",
+      "status": "現行",
+      "category": "確信準則",
+      "mandatory": "非強制性",
+      "passed": "2015",
+      "effective": "2015",
+      "symbol": "🟢",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 1.38
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": "AA1000 Stakeholder Engagement Standard",
+          "url": "https://www.accountability.org/standards/aa1000-stakeholder-engagement"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "46",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.418Z",
+      "name": "Nagoya Protocol",
+      "full_name": null,
+      "status": "現行",
+      "category": "國際公約",
+      "mandatory": "準強制",
+      "passed": "2010.10.29",
+      "effective": "2014.10.12",
+      "symbol": "🟢",
+      "color": "#FFD54F",
+      "regions": [],
+      "timeline": {
+        "copy": null,
+        "main": 12.368421052631579
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.cbd.int/abs/about/default.shtml"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "9",
+      "needs_review": true,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.575Z",
+      "name": "上市公司編製與申報永續報告書作業辦法(2025.5.5修正)",
+      "full_name": "上市公司編製與申報永續報告書作業辦法",
+      "status": "現行",
+      "category": "其他",
+      "mandatory": "準強制",
+      "passed": "2014.03.16",
+      "effective": "2014.03.16",
+      "symbol": "🟢",
+      "color": "#FFD54F",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": -6.78
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": "臺灣證券交易所 法規分享知識庫",
+          "url": "https://twse-regulation.twse.com.tw/m/LawContent.aspx?FID=FL075209"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "36(1)",
+      "needs_review": false,
+      "series": "GBP 2014",
+      "series_order": 1,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.148Z",
+      "name": "GBP 2014",
+      "full_name": "GBP 2014, Green Bond Principles 2014",
+      "status": "失效／被取代",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "非強制性",
+      "passed": "2014",
+      "effective": "2014",
+      "symbol": "🔴",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 7.56
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.icmagroup.org/assets/documents/Regulatory/Green-Bonds/Green-Bonds-Principles-2014.pdf"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "2",
+      "needs_review": true,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:26.669Z",
+      "name": "ISAE 3410(20261215廢止)",
+      "full_name": "ISAE 3410, Assurance Engagements on Greenhouse Gas Statements",
+      "status": "失效／被取代",
+      "category": "確信準則",
+      "mandatory": "非強制性",
+      "passed": "2012",
+      "effective": "2013",
+      "symbol": "🔴",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 2.22
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": "ISAE 3410, Assurance Engagements on Greenhouse Gas Statements",
+          "url": "https://www.fsr.dk/Files/Files/Dokumenter/Faglig/Revision/Revision%20og%20erkl%C3%A6ringsopgaver/ISAE%203410-Final%206-6-12.pdf"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "9(4)",
+      "needs_review": false,
+      "series": "GRI Guidelines G1",
+      "series_order": 4,
+      "version": null,
+      "updated": "2026-11-15T10:19:26.853Z",
+      "name": "GRI Guidelines G4",
+      "full_name": null,
+      "status": "失效／被取代",
+      "category": "揭露標準與框架",
+      "mandatory": "非強制性",
+      "passed": "2013",
+      "effective": "2013",
+      "symbol": "🔴",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 4.8
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": "GRI - Who we are",
+          "url": "https://www.globalreporting.org/about-gri/vision-mission-and-history/"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "3(1)",
+      "needs_review": false,
+      "series": "永續公司治理藍圖",
+      "series_order": 1,
+      "version": "1.0",
+      "updated": "2026-11-15T10:19:27.503Z",
+      "name": "永續公司治理藍圖1.0",
+      "full_name": "強化我國公司治理藍圖(2013~17)",
+      "status": "失效／被取代",
+      "category": "政策",
+      "mandatory": "部分強制",
+      "passed": "2013",
+      "effective": "2013",
+      "symbol": "🔴",
+      "color": "#B39DDB",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": -1.35
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": "2013 強化我國公司治理藍圖",
+          "url": "https://www.fsc.gov.tw/fckdowndoc?file=/2013%E5%BC%B7%E5%8C%96%E6%88%91%E5%9C%8B%E5%85%AC%E5%8F%B8%E6%B2%BB%E7%90%86%E8%97%8D%E5%9C%96(1).pdf&flag=doc"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "26",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.058Z",
+      "name": "PSI",
+      "full_name": "PSI, Principles for Sustainable Insurance",
+      "status": "現行",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "準強制",
+      "passed": "2012",
+      "effective": "2012",
+      "symbol": "🟢",
+      "color": "#FFD54F",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 7.8
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.unepfi.org/industries/insurance/the-principles-for-sustainable-insurance/"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "35",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.139Z",
+      "name": "IFC Performance Standards on Environmental and Social Sustainability",
+      "full_name": "International Finance Corporation Performance Standards on Environmental and Social Sustainability",
+      "status": "現行",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "準強制",
+      "passed": "2011",
+      "effective": "2012.01.01",
+      "symbol": "🟢",
+      "color": "#FFD54F",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 5.46
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.ifc.org/content/dam/ifc/doc/mgrt/ifc-performance-standards.pdf"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "35",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.808Z",
+      "name": "金融消費者保護法",
+      "full_name": null,
+      "status": "現行",
+      "category": "法規",
+      "mandatory": "強制性",
+      "passed": "2011.06.29",
+      "effective": "2011.12.30",
+      "symbol": "🟢",
+      "color": "#FF8A8A",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380226"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "10",
+      "needs_review": true,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.584Z",
+      "name": "上市櫃公司永續發展實務守則(2025.9.2修正)",
+      "full_name": "上市櫃公司永續發展實務守則",
+      "status": "現行",
+      "category": "其他",
+      "mandatory": "非強制性",
+      "passed": "2011.08.22",
+      "effective": "2011.08.22",
+      "symbol": "🟢",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": -7.62
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": "法規分享知識庫",
+          "url": "https://twse-regulation.twse.com.tw/TW/law/DAT0201.aspx?FLCODE=FL052368"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "26",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.726Z",
+      "name": "上市櫃公司薪資報酬委員會設置及行使職權辦法",
+      "full_name": null,
+      "status": "現行",
+      "category": "法規",
+      "mandatory": "強制性",
+      "passed": "2011.03.18",
+      "effective": "2011.03.18",
+      "symbol": "🟢",
+      "color": "#FF8A8A",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0400149"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "29",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.755Z",
+      "name": "金融控股公司及銀行業內部控制及稽核制度實施辦法",
+      "full_name": null,
+      "status": "現行",
+      "category": "法規",
+      "mandatory": "強制性",
+      "passed": "2010.03.29",
+      "effective": "2010.03.29",
+      "symbol": "🟢",
+      "color": "#FF8A8A",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://law.fsc.gov.tw/LawContent.aspx?id=FL049894"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "44",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.888Z",
+      "name": "保險業風險管理實務守則",
+      "full_name": null,
+      "status": "現行",
+      "category": "其他",
+      "mandatory": "非強制性",
+      "passed": "2009.12.31",
+      "effective": "2009.12.31",
+      "symbol": "🟢",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://law.fsc.gov.tw/LawContent.aspx?id=GL001093"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "14",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:26.951Z",
+      "name": "PRI",
+      "full_name": "PRI, Principle of Responsible Investment",
+      "status": "現行",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "準強制",
+      "passed": "2006",
+      "effective": "2006",
+      "symbol": "🟢",
+      "color": "#FFD54F",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 7.8
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.unpri.org/about-PRI"
+        },
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.unpri.org/about-PRI/what-principles-for-responsible-investment"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "9(3)",
+      "needs_review": false,
+      "series": "GRI Guidelines G1",
+      "series_order": 3,
+      "version": null,
+      "updated": "2026-11-15T10:19:26.840Z",
+      "name": "GRI Guidelines G3",
+      "full_name": null,
+      "status": "失效／被取代",
+      "category": "揭露標準與框架",
+      "mandatory": "非強制性",
+      "passed": "2006",
+      "effective": "2006",
+      "symbol": "🔴",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 4.8
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": "GRI - Who we are",
+          "url": "https://www.globalreporting.org/about-gri/vision-mission-and-history/"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "40",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.852Z",
+      "name": "銀行公司治理實務守則",
+      "full_name": null,
+      "status": "現行",
+      "category": "其他",
+      "mandatory": "非強制性",
+      "passed": "2004.11.25",
+      "effective": "2004.11.25",
+      "symbol": "🟢",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": -8.04
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.ba.org.tw/FileDownload/Download?FileId=cc0a589c-4430-4b6e-9ca2-b32eff12419f&FileName=%E9%8A%80%E8%A1%8C%E6%A5%AD%E5%85%AC%E5%8F%B8%E6%B2%BB%E7%90%86%E5%AF%A6%E5%8B%99%E5%AE%88%E5%89%87.pdf"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "32",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.781Z",
+      "name": "金融控股公司公司治理實務守則",
+      "full_name": null,
+      "status": "現行",
+      "category": "其他",
+      "mandatory": "非強制性",
+      "passed": "2003.12.31",
+      "effective": "2003.12.31",
+      "symbol": "🟢",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.banking.gov.tw/uploaddowndoc?file=business/202210171049090.pdf&filedisplay=1111003%E9%87%91%E8%9E%8D%E6%8E%A7%E8%82%A1%E5%85%AC%E5%8F%B8%E6%B2%BB%E7%90%86%E5%AF%A6%E5%8B%99%E5%AE%88%E5%89%87%E5%85%A8%E6%96%87.pdf&flag=doc"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "45",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.409Z",
+      "name": "Cartagena Protocol",
+      "full_name": null,
+      "status": "現行",
+      "category": "國際公約",
+      "mandatory": "準強制",
+      "passed": "2000.01.29",
+      "effective": "2003.09.11",
+      "symbol": "🟢",
+      "color": "#FFD54F",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://bch.cbd.int/protocol/background"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "28",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.744Z",
+      "name": "公開發行公司建立內部控制制度處理準則",
+      "full_name": null,
+      "status": "現行",
+      "category": "準則",
+      "mandatory": "強制性",
+      "passed": "2002.11.18",
+      "effective": "2002.11.18",
+      "symbol": "🟢",
+      "color": "#FF8A8A",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0400045"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "9(2)",
+      "needs_review": false,
+      "series": "GRI Guidelines G1",
+      "series_order": 2,
+      "version": null,
+      "updated": "2026-11-15T10:19:26.829Z",
+      "name": "GRI Guidelines G2",
+      "full_name": null,
+      "status": "失效／被取代",
+      "category": "揭露標準與框架",
+      "mandatory": "非強制性",
+      "passed": "2002",
+      "effective": "2002",
+      "symbol": "🔴",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 5.22
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": "GRI - Who we are",
+          "url": "https://www.globalreporting.org/about-gri/vision-mission-and-history/"
+        }
+      ]
+    },
+    {
+      "international": false,
+      "source": "臺灣",
+      "number": "43",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.879Z",
+      "name": "保險業內部控制及稽核制度實施辦法",
+      "full_name": null,
+      "status": "現行",
+      "category": "法規",
+      "mandatory": "強制性",
+      "passed": "2001.12.20",
+      "effective": "2001.12.20",
+      "symbol": "🟢",
+      "color": "#FF8A8A",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": -5.1
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390052"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "32",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.112Z",
+      "name": "GHG Protocol",
+      "full_name": "GHG Protocol, Greenhouse Gas Protocol",
+      "status": "現行",
+      "category": "揭露標準與框架",
+      "mandatory": "非強制性",
+      "passed": "2001",
+      "effective": "2001",
+      "symbol": "🟢",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 6.72
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://ghgprotocol.org/sites/default/files/standards/ghg-protocol-revised.pdf"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "9(1)",
+      "needs_review": false,
+      "series": "GRI Guidelines G1",
+      "series_order": 1,
+      "version": null,
+      "updated": "2026-11-15T10:19:26.816Z",
+      "name": "GRI Guidelines G1",
+      "full_name": null,
+      "status": "失效／被取代",
+      "category": "揭露標準與框架",
+      "mandatory": "非強制性",
+      "passed": "2000",
+      "effective": "2000",
+      "symbol": "🔴",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 4.8
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": "GRI - Who we are",
+          "url": "https://www.globalreporting.org/about-gri/vision-mission-and-history/"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "48",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.436Z",
+      "name": "UNCCD",
+      "full_name": "United Nations Convention to Combat Desertification, UNCCD\n 聯合國防治荒漠化公約",
+      "status": "現行",
+      "category": "國際公約",
+      "mandatory": "準強制",
+      "passed": "1994.06.17",
+      "effective": "1996.12.26",
+      "symbol": "🟢",
+      "color": "#FFD54F",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.unccd.int/convention/history-unccd"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "4",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:26.703Z",
+      "name": "UNFCCC",
+      "full_name": "UNFCCC, United Nations Framework Convention on Climate Change",
+      "status": "現行",
+      "category": "國際公約",
+      "mandatory": "非強制性",
+      "passed": "1992",
+      "effective": "1994",
+      "symbol": "🟢",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 10.8
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://unfccc.int/process-and-meetings/united-nations-framework-convention-on-climate-change"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "44",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.399Z",
+      "name": "UNCBD",
+      "full_name": "Convention on Biological Diversity, UNCBD\n 生物多樣性公約",
+      "status": "現行",
+      "category": "國際公約",
+      "mandatory": "準強制",
+      "passed": "1992.05.22",
+      "effective": "1993.12.29",
+      "symbol": "🟢",
+      "color": "#FFD54F",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": null
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.cbd.int/convention/text"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "31",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.103Z",
+      "name": "IPCC",
+      "full_name": "IPCC, Intergovernmental Panel on Climate Change",
+      "status": "現行",
+      "category": "國際公約",
+      "mandatory": "非強制性",
+      "passed": "1988",
+      "effective": "1988",
+      "symbol": "🟢",
+      "color": "#81D4FA",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 6.3
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://www.ipcc.ch/"
+        }
+      ]
+    },
+    {
+      "international": true,
+      "source": "國際",
+      "number": "25",
+      "needs_review": false,
+      "series": null,
+      "series_order": null,
+      "version": null,
+      "updated": "2026-11-15T10:19:27.048Z",
+      "name": "Equator Principles",
+      "full_name": null,
+      "status": "現行",
+      "category": "永續金融與經濟活動分類準則",
+      "mandatory": "準強制",
+      "passed": "2020",
+      "effective": null,
+      "symbol": "🟢",
+      "color": "#FFD54F",
+      "regions": [],
+      "timeline": {
+        "main": null,
+        "copy": 7.8
+      },
+      "documents": [
+        {
+          "kind": "official",
+          "label": null,
+          "url": "https://equator-principles.com/"
+        }
+      ]
+    }
+  ]
+}

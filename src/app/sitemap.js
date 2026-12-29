@@ -12,6 +12,7 @@ const routes = [
   { path: "/latest_news/sustainfre-feedback", priority: 0.8, changeFrequency: "monthly" },
   { path: "/finance_information/news", priority: 0.7, changeFrequency: "weekly" },
   { path: "/finance_information/relevant_regulations", priority: 0.6, changeFrequency: "monthly" },
+  { path: "/finance_information/regulation_database", priority: 0.8, changeFrequency: "monthly" },
   { path: "/research_result/research_studies", priority: 0.8, changeFrequency: "monthly" },
   { path: "/research_result/research_solutions", priority: 0.9, changeFrequency: "monthly" },
   { path: "/research_result/research_solutions/financial-industry-disclosure", priority: 0.7, changeFrequency: "monthly" },
