@@ -47,6 +47,8 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 ### 更新公開資料
 
+已有完整的公開版 `data.json` 時，可直接依照[官網 JSON 維護與發布手冊](docs/regulations-json-guide.md)的三步驟，在 GitHub 網頁上換檔、預覽及發布。需要從內部系統重新匯出時，請依下列步驟操作。
+
 1. 在內網管理系統完成資料維護。請先確認待公開的名稱、全稱、分類及所連結的文件可供公眾查閱。
 2. 於能存取該管理系統的電腦，在網站目錄執行 `npm run regulations:sync`。預設讀取 `http://127.0.0.1:8080`，若管理服務在其他內網位址，使用 `npm run regulations:sync -- http://內網主機:8080`。
 3. 檢查 `src/app/finance_information/regulation_database/data.json` 的差異，尤其是新增的文件網址。執行 `npm run regulations:test`、`npm run lint` 與 `npm run build`。
